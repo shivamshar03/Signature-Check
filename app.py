@@ -142,8 +142,3 @@ st.sidebar.write("""
 - The app extracts features from both images using a deep learning model.
 - It computes a similarity score based on the embeddings of the images.
 """)
-
-# Add footer with contact info or credits
-st.sidebar.markdown("### Credits")
-st.sidebar.write("Developed by [Kore Sampath Kumar].")
-st.sidebar.markdown("[LinkedIn](https://www.linkedin.com/in/kore-sampath-kumar-618b3762/)")
